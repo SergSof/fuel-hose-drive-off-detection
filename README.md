@@ -20,7 +20,7 @@ The system is undergoing field testing at a fuel station. This repository presen
 
 ## Fuel Station Footage
 
-https://github.com/user-attachments/assets/4f3e39ac-9114-430b-9714-2d043a2775c9
+https://github.com/user-attachments/assets/7d012e59-b04d-402c-8b3c-28ad394635cc
 
 [Original recording on Google Drive](https://drive.google.com/file/d/1gLvZyJlmP-qda9sM7vhvhWyPoG49JObs/view?usp=drivesdk)
 
